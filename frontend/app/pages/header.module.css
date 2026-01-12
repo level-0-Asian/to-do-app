@@ -1,0 +1,40 @@
+header {
+
+    
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    background-color: var(--background);
+    color: var(--primary);
+    border-bottom: 1px solid var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+h1 {
+    height: var(--title);
+    font-size: 32px;
+    color: var(--primary);
+}
+
+p {
+    color: var(--primary);
+    font-size: 32;
+    height: var(--title);
+}
+
+input {
+    height: 36px;
+}
+
+
+.Search {
+
+}
+
+.Btn {
+
+}
